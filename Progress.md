@@ -1,7 +1,7 @@
 All my research is on www.otahal.16mb.com
 
-Virtualbox - ready
-VNC server - ready
-Tomcat 6 - probbably ready 
-Client does not work
-Guacamole server install - future.
+Virtualbox - ready</br>
+VNC server - ready</br>
+Tomcat 6 - probbably ready</br> 
+Client does not work</br>
+Guacamole server install - future</br>
