@@ -19,4 +19,6 @@ move file guacamole.war to tomcat6/webapps<br />
 # mv guacamole-0.9.3.war /var/lib/tomcat6/webapps/<br />
 open browser and go to  http://localhost:8080/guacamole<br />
 new folder will be deployed in /var/lib/tomcat6/webapps/<br />
+something like this will show up:
+
 </p>
