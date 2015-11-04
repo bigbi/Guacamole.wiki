@@ -7,7 +7,7 @@ All my research is on www.otahal.16mb.com
 <p>Guacamole server install - ready</p>
 
 <p>
-<h6>Client setup:</h6><br />
+<h6>Client setup:</h6>
 Tomcat install:<br />
 apt-get install tomcat6 tightvncserver gcc make xterm<br />
 Where to download guacamole client:<br />
