@@ -1,10 +1,12 @@
 All my research is on www.otahal.16mb.com
 
-<p>Virtualbox - ready</p>
-<p>VNC server - ready</p>
-<p>Tomcat 6 - ready</p>
-<p>Client - ready</p>
-<p>Guacamole server install - ready</p>
+<p>
+Virtualbox - ready<br />
+VNC server - ready<br />
+Tomcat 6 - ready<br />
+Client - ready<br />
+Guacamole server install - ready
+</p>
 
 <p>
 <h6>Client setup:</h6>
